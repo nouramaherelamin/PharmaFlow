@@ -10,6 +10,13 @@
 
 ### 📌 Project
 # PharmaFlow — Pharmacy Data Engineering & Analytics Platform
+<p align="center">
+  <img src="pharmaflow-project-overview.png" alt="PharmaFlow Project Overview" width="100%">
+</p>
+
+<p align="center">
+  <strong>Microsoft Data Engineer Initiative · AI & Data Science Track · Group ONL5_AIS5_S3</strong>
+</p>
 
 End-to-end data project: raw pharmacy sales (CSV) → **Apache Airflow** ingestion → **SQL Server** staging, cleaning and validation → **star-schema Data Warehouse** → **ML forecasting + Flask dashboard**.
 
